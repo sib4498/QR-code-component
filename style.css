@@ -1,0 +1,68 @@
+/* Design tokens (swap values to match style-guide.md) */
+:root {
+  --bg-canvas: hsl(212, 45%, 89%);
+  --bg-card: hsl(0, 0%, 100%);
+  --text-heading: hsl(218, 44%, 22%);
+  --text-body: hsl(216, 15%, 48%);
+  --radius-card: 20px;
+  --radius-image: 10px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Outfit", system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--text-body);
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.page {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.qr-card {
+  width: 100%;
+  max-width: 320px;
+  background-color: var(--bg-card);
+  padding: 16px 16px 40px;
+  border-radius: var(--radius-card);
+  box-shadow: 0 25px 25px rgba(0, 0, 0, 0.0477);
+  text-align: center;
+}
+
+.qr-card__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: var(--radius-image);
+  margin-bottom: 24px;
+}
+
+.qr-card__title {
+  font-size: 1.375rem; /* ~22px */
+  line-height: 1.2;
+  font-weight: 700;
+  color: var(--text-heading);
+  margin-bottom: 16px;
+  padding-inline: 8px;
+}
+
+.qr-card__description {
+  font-size: 0.9375rem; /* 15px */
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+  padding-inline: 12px;
+}
